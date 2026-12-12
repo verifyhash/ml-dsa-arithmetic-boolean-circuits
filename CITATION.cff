@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these FIPS 204 ML-DSA Boolean circuits, please cite this release."
+title: "NIST FIPS 204 ML-DSA (q=8380417) Zero-NOT Boolean Circuits (18 Circuits: Power2Round, Decompose, HighBits, Solinas ModMul & NTT Butterfly)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ml-dsa-arithmetic-boolean-circuits"

@@ -1,0 +1,27 @@
+{
+  "title": "NIST FIPS 204 ML-DSA (q=8380417) Zero-NOT Boolean Circuits (18 Circuits: Power2Round, Decompose, HighBits, Solinas ModMul & NTT Butterfly)",
+  "upload_type": "software",
+  "description": "<p>Eighteen verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for the core modular arithmetic, NTT butterfly, rounding, and decomposition primitives of NIST FIPS 204 ML-DSA (q = 8380417 = 2^23 - 2^13 + 1), targeting Threshold ML-DSA, masking, MPC, and FHE. Includes Power2Round (21A / AD=10, GD=13), zero-multiplier ML-DSA-65/87 HighBits (35A / AD=10) and Decompose (62A / AD=16), ML-DSA-44 HighBits (89A / AD=15) and Decompose (118A / AD=22), ModAdd/ModSub (68A/66A / AD=7), Solinas sparse-reduction ModMul (1,225A / AD=25, GD=56), and Cooley-Tukey NTT Butterfly (1,358A / AD=32, GD=72).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ML-DSA",
+    "Dilithium",
+    "FIPS 204",
+    "Post-Quantum Cryptography",
+    "Threshold ML-DSA",
+    "Power2Round",
+    "Decompose",
+    "Solinas prime",
+    "NTT",
+    "Boolean circuit",
+    "AND-depth",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}
